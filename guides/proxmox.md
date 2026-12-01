@@ -48,4 +48,6 @@ Open `http://<container-address>` (shown with `hostname -I` in the console). Cha
 * **Data:** `/opt/timetap/timetap-data` inside the container. A Proxmox backup of the container (**Backup** >
   **Backup now**, or a scheduled job) includes it.
 * **Updating:** in the console, `cd /opt/timetap && docker compose pull && docker compose up -d`.
+* **Forgot the password:** in the console, `cd /opt/timetap && docker compose exec timetap reset-password Admin`
+  (your login name instead of Admin). Log in with the one-time password it shows and choose your own.
 * More about the settings: [Docker](docker.md).

@@ -46,4 +46,8 @@ there once. Open `http://<nas-address>:8088` and change the password under **Acc
 * **Data:** `docker/timetap/data`. Include it in **Hyper Backup**.
 * **Updating:** **Container Manager** > **Project** > `timetap` > **Action** > **Build** (it downloads the newest
   image and restarts), or **Image** > the Timetap image > **Update** when one is offered.
+* **Forgot the password:** someone else's, an admin gives a new one under Admin > People > **New password**. Your own,
+  as the only admin: on the NAS (SSH), `sudo docker exec -it <container> reset-password Admin` - the container's name
+  is in the list (`timetap-timetap-1` or similar), and your login name instead of Admin. Log in with the one-time
+  password it shows and choose your own.
 * If the firewall is on: **Control Panel** > **Security** > **Firewall** - allow port 8088 (and 8443 for https).

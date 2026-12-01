@@ -8,9 +8,8 @@ The app works two ways:
 * **On the phone alone** - no server. Your hours, projects, weeks and months stay on the phone. Choose *Use on this
   phone* when you open it.
 * **Connected to your Timetap** - the phone clocks you in and out, switches projects and reads tags, the same as a
-  reader. Away from the office it keeps what you do and sends it when it reaches the server again; that part of the
-  day is marked *remote*. When you get to work - you tap your tag on a reader, or the phone joins the work network -
-  the remote part ends there and the rest of the day counts as at the office, without clocking out.
+  reader. When it can't reach the server it keeps what you do and sends it when it can. A day you worked from home is
+  marked *remote* only when you tick it (the Remote box on the Week page); nothing is marked by itself.
 
 ## Two versions in one app
 
@@ -24,7 +23,15 @@ Timetap. Connected to your Timetap server, the phone follows the server's versio
 
 On **Month**: **Select days**, tap the days, then **Mark as...** - holiday, sick, time off and the rest, or *Remove
 marks*. A sick note with a doctor asks how much: 100 %, or part time (20-99 %). On a part-time sick day the day shows the
-hours you worked, against what the sick note leaves for work. Month also shows the holiday days left this year and,
+hours you worked, against what the sick note leaves for work. Working more than that in a week makes the sick leave
+smaller instead of adding to your time bank (tell NAV and your employer); only hours beyond a full normal week add to
+it.
+
+**Agreed short days** are for a health-related agreement with your employer, such as NAV's exemption for a long-term or
+chronic illness. Connected, an admin turns them on for you; on the phone alone, turn them on in Settings > Sick leave and
+care days. Mark the day as *Agreed short day* with the hours you were away (coming in later or going home earlier).
+Those hours fill the day up to a normal day, so they never take from your time bank, and they don't use up
+self-certified sick days. Today's Time bank card shows them this week, this month and this year. Month also shows the holiday days left this year and,
 in Timetap, how much self-certified sick leave and sick-child days you have used.
 
 Connected to a server, holiday that needs approval goes to an admin. If it's declined, the reason shows on Today and in

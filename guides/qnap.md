@@ -44,4 +44,8 @@ printed there once. Open `http://<nas-address>:8088` and change the password und
 * **Data:** `Container/timetap`. Include it in **Hybrid Backup Sync**.
 * **Updating:** **Container Station** > **Applications** > `timetap` > the menu (⋯) > **Recreate**, with "pull the
   latest image" ticked.
+* **Forgot the password:** someone else's, an admin gives a new one under Admin > People > **New password**. Your own,
+  as the only admin: on the NAS (SSH), `sudo docker exec -it <container> reset-password Admin` - the container's name
+  is in the list (`timetap-timetap-1` or similar), and your login name instead of Admin. Log in with the one-time
+  password it shows and choose your own.
 * If the port is taken, change `8088` to another free port and use that in the address.

@@ -28,6 +28,17 @@ docker compose logs timetap
 
 Open `http://<this computer's address>` and log in as **Admin** with that password. Change it under **Account**.
 
+## Forgot the password
+
+Someone else's: an admin gives a new one under Admin > People > **New password**. Your own, as the only admin, in the
+Timetap folder (your login name instead of Admin; without a name it lists them):
+
+```bash
+docker compose exec timetap reset-password Admin
+```
+
+Log in with the one-time password it shows and choose your own. The hours, people and settings stay.
+
 ## The settings in docker-compose.yml
 
 | Setting | What it is |

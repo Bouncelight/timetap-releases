@@ -70,3 +70,7 @@ Updates come from **IT > Software** - see [Updating](updating.md).
 * The installer stops with a message: it says what went wrong. Running it again is safe; on a Pi that already has
   Timetap it changes nothing.
 * The server's own log: `journalctl -u timetap -n 50` on the Pi.
+* **Forgot the password:** someone else's, an admin gives a new one under Admin > People > **New password**. Your own,
+  as the only admin, on the Pi (your login name instead of Admin; without a name it lists them):
+  `sudo /home/time/timetap-server/server/reset-password Admin`. Log in with the one-time password it shows and choose
+  your own.

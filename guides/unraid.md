@@ -32,3 +32,7 @@ Click the icon > **WebUI**, or open `http://<unraid-address>:8088`. Change the p
 * **Updating:** Docker > the Timetap icon > **Check for updates**, then **apply update**. The data stays.
 * **https:** fill in *This server's address* (Unraid's IP address) in the template, then see [https](https.md).
 * The files belong to PUID 99 / PGID 100, Unraid's usual for appdata (under *Show more settings*).
+* **Forgot the password:** someone else's, an admin gives a new one under Admin > People > **New password**. Your own,
+  as the only admin: the Timetap icon > **Console**, then `reset-password Admin` (your login name instead of Admin;
+  `reset-password` alone lists the names). Log in with the one-time password it shows and choose your own. Removing
+  and reinstalling the container doesn't help: the data folder stays, so no new first login is printed.
