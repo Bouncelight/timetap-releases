@@ -20,8 +20,12 @@ same for everyone at the workplace.
 
 ## The iPhone app
 
-Connect the app with the address `name.relay.timetap.no` and a code from **Account > Connect a phone**. It then works
-from anywhere. (A coming version of the app finds the right address by itself.)
+**App 1.3 or newer** finds the way by itself: while *Phones from outside* is on, it uses the relay - from anywhere,
+inside the office too - and the secure address on the work network when the relay can't be reached (an internet outage
+at the office). Phones connected before move by themselves; a new phone can be connected with either address and a
+code from **Account > Connect a phone**.
+
+**App 1.2:** connect it with the address `name.relay.timetap.no` to use it from outside.
 
 ## The web page from outside: two-step login
 
