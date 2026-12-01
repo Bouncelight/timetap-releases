@@ -28,6 +28,7 @@ normal WiFi.
 * [A secure address (https)](guides/https.md) - `https://yourname.timetap.no`, trusted by every browser and iPhone
 * [The NFC readers](guides/readers.md) - set up a new reader from the web page
 * [The iPhone app](guides/iphone.md)
+* [Remote access](guides/remote-access.md) - from home, mobile data or another network, with two-step login
 * [Updating](guides/updating.md) - from the IT page, one button
 * [Backups and starting over on a new server](guides/backups.md)
 
