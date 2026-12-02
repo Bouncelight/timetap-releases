@@ -44,5 +44,12 @@ someone presses **Install** on its IT page. Each release comes with:
 
 The Docker image is `ghcr.io/bouncelight/timetap`.
 
+## Licence
+
+Timetap is free to use: run it, self-host it and change it for your own workplace. Its code comes with every release.
+What you may not do is use it to provide a product that competes with Timetap - for example selling it, or a copy of
+it, as your own. The licence is the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0);
+see [LICENSE](LICENSE). The iPhone app is sold separately in the App Store.
+
 Questions and problems: [open an issue](https://github.com/Bouncelight/timetap-releases/issues), or email
 [contact@timetap.no](mailto:contact@timetap.no). Invitation codes for a Timetap address: [code@timetap.no](mailto:code@timetap.no).

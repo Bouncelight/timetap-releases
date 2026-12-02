@@ -1,0 +1,20 @@
+Timetap - licence
+
+Required Notice: Copyright 2026 Jon-André (https://timetap.no)
+
+Timetap is licensed under the PolyForm Shield License 1.0.0:
+https://polyformproject.org/licenses/shield/1.0.0
+
+SPDX-License-Identifier: PolyForm-Shield-1.0.0
+
+
+In plain words (the licence at the address above is what counts):
+
+* Anyone may use Timetap for free: run it, self-host it, change it, and use it for their own workplace and staff.
+* Nobody may use it to provide a product that competes with Timetap, or with what its maker provides with it (the
+  iPhone app, the relay at relay.timetap.no, the name.timetap.no addresses) - for example selling Timetap, or a copy
+  of it, as their own.
+* Whoever passes on a copy keeps this file with it (or the licence's address) and the Required Notice line above.
+
+Not covered by this licence: the iPhone app (separate, sold in the App Store), and the parts made by others listed in
+THIRD-PARTY.md, which keep their own licences.
